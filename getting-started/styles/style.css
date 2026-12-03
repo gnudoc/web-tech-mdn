@@ -33,8 +33,3 @@ img {
     margin: 0 auto;
     border: 1px solid grey;
 }
-
-.done {
-    color: darkseagreen;
-    text-decoration: line-through solid black 2px;
-}
