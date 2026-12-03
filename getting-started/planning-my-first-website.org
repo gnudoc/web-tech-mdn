@@ -1,0 +1,81 @@
+#+title: Penguins of Antarctica!
+#+subtitle: Beware of The Awesome Security Guards of the Ice!
+* Meet the best-dressed Birds in the World!
+Antarctica is a cold, icy place at the bottom of the Earth. It is home to some amazing animals, including several species of beautiful penguins!
+** What are Penguins?
+Penguins are birds. There are 18 recognised species. They are almost entirely Southern hemisphere animals. They cannot fly but they are excellent swimmers! They use their flippers to glide through the water and catch fish, squid and krill. Even their overall body colouring is particularly suited to life in the water - for an animal looking down on them from above, their dark back matches the seabed, but when viewed from below, their pale belly matches the bright sky.
+** Life in the Snow and Ice
+Penguins, particularly Antarctic penguins, have thick waterproof layers of feathers, and a layer of fat to keep them warm in freezing conditions. They often huddle together for warmth. They are excellent at walking on ice without slipping, and some species are also good at sliding on their bellies long distances.
+** Fun Penguin Facts
+ * Emperor penguins are the tallest penguins in the world
+ * Emperor dads are great at keeping their eggs warm for extended periods of time
+ * Penguins are great at surviving extreme temperatures
+ * 2 species of penguin live in the Antarctic continent exclusively:
+   - Emperor
+   - Adelie
+ * 6 others live on the Antarctic Peninsula and Sub-Antarctic regions/Islands
+   - Gentoo
+   - Chinstrap
+   - Macaroni
+   - King
+   - Southern Rockhopper
+   - Northern Rockhopper
+#+CAPTION: 2 gentoo penguins with their heads raised and beaks open
+#+NAME: 2-gentoo
+[[./images/gentoo.png]]
+** Thanks for Visiting!
+I hope you had fun and learned something!
+* Layout
+#+begin_example
+  +--------------------------------------------------------------------+
+  |     h1 Penguins of Antarctica                                      |
+  |     p Beware of the Awesome Security Guards...                     |
+  +--------------------------------------------------------------------+
+  |     h2 Meet the Best-dressed Birds in the World!                   |
+  |     [ Intro para ]                                                 |
+  |                                                                    |
+  |     +---------------------------------------------+                |
+  |     |                                             |                |
+  |     |                                             |                |
+  |     |          gentoo.png                         |                |
+  |     |                                             |                |
+  |     |                                             |                |
+  |     +---------------------------------------------+                |
+  |          caption 2 gentoo penguins...                              |
+  |                                                                    |
+  |      h3 What are penguins?                                         |
+  |         [ para ]                                                   |
+  |                                                                    |
+  |      h3 Life in the Snow and Ice                                   |
+  |         [ para ]                                                   |
+  |                                                                    |
+  |      h3 Fun Penguin Facts                                          |
+  |         * Emperor ...                                              |
+  |         * ...                                                      |
+  |         * ...                                                      |
+  |                                                                    |
+  |                                                                    |
+  +--------------------------------------------------------------------+
+  |    footer Thanks for Visiting!                                     |
+  |                                                                    |
+  +--------------------------------------------------------------------+
+#+end_example
+* Color
+bg-color - #2b4412
+* Fonts
+#+begin_src html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+#+end_src
+#+begin_src css
+
+.roboto-something-unique {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100; //anything from 100-900
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+#+end_src
